@@ -1,24 +1,36 @@
-Chapter 11 · Day 1 · Labs 1 and 2
-Move this folder to your Desktop and rename it portfolio-repo.
-Everything is built except the js folder. That part is yours.
+Chapter 11 · Milestones 1 and 2
+Full steps: the Chapter 11 page on the class website.
 
-LAB 1 (Milestone 1) - you write the two blank lines:
-  cd ~/Desktop/portfolio-repo
-  ______________        <- make a folder called js
-  ______________        <- create the file js/main.js
-  ls -R                 <- compare with the target tree below
+THE 2 FOLDERS
+  web2-agency-starter  = the CLASS's files. Copy from it. Never type in it.
+  portfolio-repo       = YOUR folder. Every edit, commit, and push happens here.
 
-Target tree:
-  .:  YOUR-TURN.txt  assets  css  index.html  js
-  ./assets:  logo.svg
-  ./css:  style.css
-  ./js:  main.js
+MILESTONE 1 - File Explorer + your code editor (no typing in Git Bash)
+  1. Copy this folder (day1-portfolio-repo) and paste it on your Desktop.
+  2. Rename the copy ON THE DESKTOP to: portfolio-repo
+     (Leave the original inside web2-agency-starter alone.)
+  3. In your editor (VS Code, Notepad, ...), inside portfolio-repo,
+     make a folder named js, and an empty file named main.js inside it.
 
-LAB 2 (Milestone 2) - we run these together first (given):
-  git config --global user.name "Your Name"
-  git config --global user.email "you@example.com"
-  git init
-Then you write:
-  ______________        <- stage every file
-  git commit -m "______________________"   <- say what changed
-Make 3 commits. Your partner checks git log --oneline.
+  Done when portfolio-repo looks like this:
+    portfolio-repo
+      assets/logo.svg
+      css/style.css
+      js/main.js        <- you make this
+      index.html
+      YOUR-TURN.txt
+
+MILESTONE 2 - Git Bash opened INSIDE portfolio-repo
+  (In portfolio-repo: right-click an empty spot -> Show more options
+   -> Open Git Bash here. The line above the $ ends in portfolio-repo.)
+
+  Once:
+    git init
+    git config user.name "Your First Last"
+    git config user.email "the email you used for GitHub"
+
+  After every change you save in your editor:
+    git add .
+    git commit -m "say what you changed"
+
+  Make 3 commits. Your partner checks: git log

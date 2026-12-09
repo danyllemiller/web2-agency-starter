@@ -37,10 +37,10 @@ git pull
 | `ch16-the-final-boss/` | 16 · The Final Boss (going live) | Your portfolio |
 
 ### Chapter 11 notes
-- `day1-portfolio-repo/`: copy it to your Desktop and rename it `portfolio-repo` (Milestones 1–3).
+- `day1-portfolio-repo/`: copy just this folder to your Desktop and rename **the copy** `portfolio-repo` (Milestones 1–3). Leave `web2-agency-starter` itself as it is: your edits, commits, and pushes all happen in `portfolio-repo`.
 - `day2-conflict-lab.zip`: **unzip it on your Desktop.** It's a ready-made Git repo with two branches that clash. It's zipped so its own Git history stays inside it.
 - `day4-link-hunt/`: the Linux Link Hunt.
-- `day5-readme/`: the README for Milestone 4.
+- `day5-readme/`: the README for Milestone 4. Copy `README.md` into `portfolio-repo` and fill in the copy there.
 
 ### Chapter 12 note
 WordPress runs in **LocalWP** (https://localwp.com). If LocalWP can't be installed on your laptop,
