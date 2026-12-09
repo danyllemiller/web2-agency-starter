@@ -26,11 +26,18 @@ MILESTONE 2 - the terminal INSIDE portfolio-repo
 
   Once:
     git init
-    git config user.name "Your First Last"
-    git config user.email "the email you used for GitHub"
+    git config user.name "Jordan Reyes"
+    git config user.email "jordan.reyes@example.com"
+  ^ That's Jordan's name and email. Type YOUR name and YOUR GitHub
+    email between the quote marks. Type nothing after the last ".
 
   After every change you save in your editor:
     git add .
-    git commit -m "say what you changed"
+    git commit -m "Change headline to Jordan Reyes"
+  ^ Write your own message between the quote marks: what you changed.
 
   Make 3 commits. Your partner checks: git log
+
+NEXT, MILESTONE 3: on github.com, make a new, EMPTY repo named
+  portfolio-repo (no README), then push this folder up to it.
+  The steps are on the Chapter 11 page.
