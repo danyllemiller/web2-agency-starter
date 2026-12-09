@@ -1,13 +1,14 @@
 Chapter 11 · Milestone 4
 Full steps: the Chapter 11 page on the class website.
 
-1. In Git Bash opened INSIDE portfolio-repo, type:  git pull
+1. Open portfolio-repo in VS Code, then Terminal -> New Terminal.
+   Type:  git pull
 2. In File Explorer, copy README.md from this folder (day5-readme)
    and paste it into portfolio-repo, right next to index.html.
 3. Open the README.md that's IN portfolio-repo in your editor.
    Fill in the three ______ lines. Save.
    (Don't type in the README here in web2-agency-starter.)
-4. Back in Git Bash (still inside portfolio-repo):
+4. Back in the terminal (still inside portfolio-repo):
      git add .
      git commit -m "Add hosting recommendation to README"
      git push

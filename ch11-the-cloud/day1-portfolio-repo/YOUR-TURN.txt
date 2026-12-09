@@ -20,9 +20,9 @@ MILESTONE 1 - File Explorer + your code editor (no typing in Git Bash)
       index.html
       YOUR-TURN.txt
 
-MILESTONE 2 - Git Bash opened INSIDE portfolio-repo
-  (In portfolio-repo: right-click an empty spot -> Show more options
-   -> Open Git Bash here. The line above the $ ends in portfolio-repo.)
+MILESTONE 2 - the terminal INSIDE portfolio-repo
+  (VS Code: File -> Open Folder -> portfolio-repo, then
+   Terminal -> New Terminal. It shows portfolio-repo before where you type.)
 
   Once:
     git init
